@@ -1,0 +1,12 @@
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Domain\bin\Debug\net10.0\ArquiteturaHexagonal.Domain.deps.json
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Domain\bin\Debug\net10.0\ArquiteturaHexagonal.Domain.dll
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Domain\bin\Debug\net10.0\ArquiteturaHexagonal.Domain.pdb
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Domain\obj\Debug\net10.0\ArquiteturaHexagonal.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Domain\obj\Debug\net10.0\ArquiteturaHexagonal.Domain.AssemblyInfoInputs.cache
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Domain\obj\Debug\net10.0\ArquiteturaHexagonal.Domain.AssemblyInfo.cs
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Domain\obj\Debug\net10.0\ArquiteturaHexagonal.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Domain\obj\Debug\net10.0\ArquiteturaHexagonal.Domain.dll
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Domain\obj\Debug\net10.0\refint\ArquiteturaHexagonal.Domain.dll
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Domain\obj\Debug\net10.0\ArquiteturaHexagonal.Domain.pdb
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Domain\obj\Debug\net10.0\ref\ArquiteturaHexagonal.Domain.dll
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Domain\obj\Debug\net10.0\Arquitet.E2889517.Up2Date

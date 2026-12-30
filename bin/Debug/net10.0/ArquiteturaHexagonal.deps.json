@@ -1,0 +1,72 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ArquiteturaHexagonal/1.0.0": {
+        "dependencies": {
+          "ArquiteturaHexagonal.Adapters.InMemory": "1.0.0",
+          "ArquiteturaHexagonal.Application": "1.0.0"
+        },
+        "runtime": {
+          "ArquiteturaHexagonal.dll": {}
+        }
+      },
+      "ArquiteturaHexagonal.Adapters.InMemory/1.0.0": {
+        "dependencies": {
+          "ArquiteturaHexagonal.Application": "1.0.0"
+        },
+        "runtime": {
+          "ArquiteturaHexagonal.Adapters.InMemory.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "ArquiteturaHexagonal.Application/1.0.0": {
+        "dependencies": {
+          "ArquiteturaHexagonal.Domain": "1.0.0"
+        },
+        "runtime": {
+          "ArquiteturaHexagonal.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "ArquiteturaHexagonal.Domain/1.0.0": {
+        "runtime": {
+          "ArquiteturaHexagonal.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ArquiteturaHexagonal/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ArquiteturaHexagonal.Adapters.InMemory/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ArquiteturaHexagonal.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ArquiteturaHexagonal.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

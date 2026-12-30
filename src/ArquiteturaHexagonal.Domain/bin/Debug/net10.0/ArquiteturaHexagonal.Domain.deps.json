@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ArquiteturaHexagonal.Domain/1.0.0": {
+        "runtime": {
+          "ArquiteturaHexagonal.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ArquiteturaHexagonal.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,17 @@
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Adapters.InMemory\bin\Debug\net10.0\ArquiteturaHexagonal.Adapters.InMemory.deps.json
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Adapters.InMemory\bin\Debug\net10.0\ArquiteturaHexagonal.Adapters.InMemory.dll
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Adapters.InMemory\bin\Debug\net10.0\ArquiteturaHexagonal.Adapters.InMemory.pdb
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Adapters.InMemory\bin\Debug\net10.0\ArquiteturaHexagonal.Application.dll
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Adapters.InMemory\bin\Debug\net10.0\ArquiteturaHexagonal.Domain.dll
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Adapters.InMemory\bin\Debug\net10.0\ArquiteturaHexagonal.Application.pdb
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Adapters.InMemory\bin\Debug\net10.0\ArquiteturaHexagonal.Domain.pdb
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Adapters.InMemory\obj\Debug\net10.0\ArquiteturaHexagonal.Adapters.InMemory.csproj.AssemblyReference.cache
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Adapters.InMemory\obj\Debug\net10.0\ArquiteturaHexagonal.Adapters.InMemory.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Adapters.InMemory\obj\Debug\net10.0\ArquiteturaHexagonal.Adapters.InMemory.AssemblyInfoInputs.cache
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Adapters.InMemory\obj\Debug\net10.0\ArquiteturaHexagonal.Adapters.InMemory.AssemblyInfo.cs
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Adapters.InMemory\obj\Debug\net10.0\ArquiteturaHexagonal.Adapters.InMemory.csproj.CoreCompileInputs.cache
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Adapters.InMemory\obj\Debug\net10.0\Arquitet.2CD219DA.Up2Date
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Adapters.InMemory\obj\Debug\net10.0\ArquiteturaHexagonal.Adapters.InMemory.dll
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Adapters.InMemory\obj\Debug\net10.0\refint\ArquiteturaHexagonal.Adapters.InMemory.dll
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Adapters.InMemory\obj\Debug\net10.0\ArquiteturaHexagonal.Adapters.InMemory.pdb
+C:\Users\Leandro\source\repos\ArquiteturaHexagonal\src\ArquiteturaHexagonal.Adapters.InMemory\obj\Debug\net10.0\ref\ArquiteturaHexagonal.Adapters.InMemory.dll

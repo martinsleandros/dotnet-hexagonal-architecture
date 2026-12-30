@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ArquiteturaHexagonal.csproj" />
+  <Project Path="src/ArquiteturaHexagonal.Adapters.InMemory/ArquiteturaHexagonal.Adapters.InMemory.csproj" />
+  <Project Path="src/ArquiteturaHexagonal.Application/ArquiteturaHexagonal.Application.csproj" />
+  <Project Path="src/ArquiteturaHexagonal.Domain/ArquiteturaHexagonal.Domain.csproj" />
+</Solution>
